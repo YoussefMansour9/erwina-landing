@@ -1,0 +1,581 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-15T21:28:17.463Z",
+  "title": "Design System: Erwina",
+  "extensions": {
+    "colorMeta": {
+      "air": {
+        "role": "neutral",
+        "displayName": "Air",
+        "canonical": "#eef4f3",
+        "oklch": "oklch(96.2% 0.007 185.3)",
+        "tonalRamp": [
+          "#080c0b",
+          "#212524",
+          "#3c4140",
+          "#5a5f5e",
+          "#7c8181",
+          "#a0a6a5",
+          "#c6cccb",
+          "#eaf0ef"
+        ]
+      },
+      "air-2": {
+        "role": "neutral",
+        "displayName": "Air Shade",
+        "canonical": "#dfeceb",
+        "oklch": "oklch(93.3% 0.014 191.4)",
+        "tonalRamp": [
+          "#050d0d",
+          "#1c2626",
+          "#384241",
+          "#55605f",
+          "#778382",
+          "#9ba7a7",
+          "#c1cecd",
+          "#e5f2f1"
+        ]
+      },
+      "foam": {
+        "role": "neutral",
+        "displayName": "Foam",
+        "canonical": "#d6f0ee",
+        "oklch": "oklch(93.6% 0.027 191.1)",
+        "tonalRamp": [
+          "#000e0e",
+          "#132827",
+          "#2f4543",
+          "#4c6361",
+          "#6e8684",
+          "#92aaa9",
+          "#b7d1cf",
+          "#dbf5f3"
+        ]
+      },
+      "teal": {
+        "role": "secondary",
+        "displayName": "Logo Teal",
+        "canonical": "#1ba39c",
+        "oklch": "oklch(64.8% 0.107 189.3)",
+        "tonalRamp": [
+          "#000e0d",
+          "#022b28",
+          "#024a47",
+          "#076c67",
+          "#04948d",
+          "#3fbab3",
+          "#6be1d9",
+          "#b5fff9"
+        ]
+      },
+      "sea": {
+        "role": "secondary",
+        "displayName": "Sea Teal",
+        "canonical": "#13858a",
+        "oklch": "oklch(56.2% 0.092 199.7)",
+        "tonalRamp": [
+          "#000e0f",
+          "#002a2c",
+          "#03494c",
+          "#076b6f",
+          "#279195",
+          "#54b6bb",
+          "#7cdde2",
+          "#befcff"
+        ]
+      },
+      "deep": {
+        "role": "neutral",
+        "displayName": "Deep",
+        "canonical": "#0b5f66",
+        "oklch": "oklch(44.4% 0.073 204.0)",
+        "tonalRamp": [
+          "#000e10",
+          "#022a2d",
+          "#01494f",
+          "#1c6970",
+          "#458d94",
+          "#6bb2b9",
+          "#91d9e0",
+          "#c6faff"
+        ]
+      },
+      "deeper": {
+        "role": "neutral",
+        "displayName": "Deeper",
+        "canonical": "#08484e",
+        "oklch": "oklch(36.8% 0.060 204.9)",
+        "tonalRamp": [
+          "#000e10",
+          "#012a2e",
+          "#09494f",
+          "#2f676e",
+          "#538b91",
+          "#77b0b6",
+          "#9dd6dd",
+          "#c7f9ff"
+        ]
+      },
+      "abyss": {
+        "role": "neutral",
+        "displayName": "Abyss",
+        "canonical": "#062f34",
+        "oklch": "oklch(28.1% 0.044 207.1)",
+        "tonalRamp": [
+          "#000e11",
+          "#012a2f",
+          "#20464c",
+          "#3f656a",
+          "#61888e",
+          "#85adb3",
+          "#aad3d9",
+          "#cdf8fe"
+        ]
+      },
+      "night": {
+        "role": "neutral",
+        "displayName": "Night",
+        "canonical": "#0a2428",
+        "oklch": "oklch(24.2% 0.032 209.0)",
+        "tonalRamp": [
+          "#010e11",
+          "#0f282c",
+          "#2b4549",
+          "#486367",
+          "#6a868b",
+          "#8eabaf",
+          "#b3d1d6",
+          "#d7f5fa"
+        ]
+      },
+      "blue": {
+        "role": "tertiary",
+        "displayName": "Splash Blue",
+        "canonical": "#3fb4de",
+        "oklch": "oklch(72.2% 0.118 226.2)",
+        "tonalRamp": [
+          "#000d14",
+          "#012836",
+          "#01475c",
+          "#056784",
+          "#038db4",
+          "#3eb3dd",
+          "#7ad9ff",
+          "#daf3fe"
+        ]
+      },
+      "magenta": {
+        "role": "primary",
+        "displayName": "Erwina Magenta",
+        "canonical": "#a0308f",
+        "oklch": "oklch(51.1% 0.181 334.6)",
+        "tonalRamp": [
+          "#1a0016",
+          "#42003a",
+          "#6e0261",
+          "#962585",
+          "#be4dab",
+          "#e773d2",
+          "#ffa9ed",
+          "#ffe6f9"
+        ]
+      },
+      "magenta-ink": {
+        "role": "primary",
+        "displayName": "Pressed Magenta",
+        "canonical": "#7c1f6e",
+        "oklch": "oklch(42.0% 0.155 334.8)",
+        "tonalRamp": [
+          "#1a0016",
+          "#420039",
+          "#6c0a5f",
+          "#8f3280",
+          "#b657a5",
+          "#de7ccb",
+          "#ffaaec",
+          "#fee6f8"
+        ]
+      },
+      "magenta-lift": {
+        "role": "primary",
+        "displayName": "Lit Magenta",
+        "canonical": "#b9449f",
+        "oklch": "oklch(57.7% 0.182 337.5)",
+        "tonalRamp": [
+          "#1b0015",
+          "#430037",
+          "#70005d",
+          "#982281",
+          "#c14ba6",
+          "#ea71cd",
+          "#ffabe7",
+          "#ffe6f7"
+        ]
+      },
+      "ink": {
+        "role": "neutral",
+        "displayName": "Ink",
+        "canonical": "#0a2428",
+        "oklch": "oklch(24.2% 0.032 209.0)",
+        "tonalRamp": [
+          "#010e11",
+          "#0f282c",
+          "#2b4549",
+          "#486367",
+          "#6a868b",
+          "#8eabaf",
+          "#b3d1d6",
+          "#d7f5fa"
+        ]
+      },
+      "ink-2": {
+        "role": "neutral",
+        "displayName": "Ink Muted",
+        "canonical": "#2d4e53",
+        "oklch": "oklch(40.1% 0.039 208.0)",
+        "tonalRamp": [
+          "#000e11",
+          "#06292e",
+          "#25464b",
+          "#436469",
+          "#65878d",
+          "#88acb2",
+          "#aed2d8",
+          "#d1f7fc"
+        ]
+      },
+      "on-deep": {
+        "role": "neutral",
+        "displayName": "On Deep",
+        "canonical": "#eaf7f6",
+        "oklch": "oklch(96.6% 0.014 191.4)",
+        "tonalRamp": [
+          "#050d0d",
+          "#1c2626",
+          "#384241",
+          "#55605f",
+          "#778382",
+          "#9ba7a7",
+          "#c1cecd",
+          "#e5f2f1"
+        ]
+      },
+      "on-deep-2": {
+        "role": "neutral",
+        "displayName": "On Deep Muted",
+        "canonical": "#b7dedb",
+        "oklch": "oklch(87.2% 0.041 190.7)",
+        "tonalRamp": [
+          "#000e0e",
+          "#052a29",
+          "#244745",
+          "#426563",
+          "#648886",
+          "#88adaa",
+          "#add4d1",
+          "#d0f8f5"
+        ]
+      },
+      "white": {
+        "role": "neutral",
+        "displayName": "White",
+        "canonical": "#ffffff",
+        "oklch": "oklch(100.0% 0.000 89.9)",
+        "tonalRamp": [
+          "#0b0b0b",
+          "#242424",
+          "#404040",
+          "#5d5d5d",
+          "#808080",
+          "#a4a4a4",
+          "#cacaca",
+          "#eeeeee"
+        ]
+      }
+    },
+    "typographyMeta": {
+      "display": {
+        "displayName": "Display",
+        "purpose": "Hero and order-band headlines, Arabic metrics."
+      },
+      "display-en": {
+        "displayName": "Display (English)",
+        "purpose": "Display under lang=en: smaller, 1.06 line-height, 0.15em word spacing."
+      },
+      "headline": {
+        "displayName": "Headline",
+        "purpose": "Section titles."
+      },
+      "volume": {
+        "displayName": "Volume",
+        "purpose": "Size numerals in the lineup; unit word at 0.5em."
+      },
+      "title": {
+        "displayName": "Title",
+        "purpose": "Route stop names."
+      },
+      "title-light": {
+        "displayName": "Title Light",
+        "purpose": "Volume-rule caption and shops call-out line."
+      },
+      "lede": {
+        "displayName": "Lede",
+        "purpose": "One paragraph under a heading, max 34rem."
+      },
+      "body": {
+        "displayName": "Body",
+        "purpose": "Running text; line-height 1.65 in English."
+      },
+      "label": {
+        "displayName": "Label",
+        "purpose": "Buttons (1.0625rem), pack labels, facts, rule labels."
+      },
+      "small": {
+        "displayName": "Small",
+        "purpose": "Footnote, placeholder note, footer legal."
+      },
+      "gauge-label": {
+        "displayName": "Gauge Label",
+        "purpose": "Edge-gauge numeral chips."
+      }
+    },
+    "shadows": [
+      {
+        "name": "masthead-float",
+        "value": "0 1px 0 rgb(10 36 40 / 0.08), 0 8px 24px -12px rgb(10 36 40 / 0.25)",
+        "purpose": "Masthead after scroll, with blur(10px) saturate(1.3) on air at 82%."
+      },
+      {
+        "name": "logo-coin",
+        "value": "0 0 0 1px rgb(10 36 40 / 0.08), 0 4px 12px -4px rgb(10 36 40 / 0.3)",
+        "purpose": "Round white logo in the header."
+      },
+      {
+        "name": "gauge-halo",
+        "value": "0 0 0 3px rgb(238 244 243 / 0.3)",
+        "purpose": "Desktop gauge tube, legible over any section."
+      },
+      {
+        "name": "readout-lift",
+        "value": "0 2px 8px -3px rgb(10 36 40 / 0.4)",
+        "purpose": "Mobile gauge readout chip."
+      },
+      {
+        "name": "focus-ring",
+        "value": "outline: 3px solid #3fb4de; outline-offset: 3px",
+        "purpose": "Every focusable element."
+      }
+    ],
+    "motion": [
+      {
+        "name": "ease-out",
+        "value": "cubic-bezier(0.16, 1, 0.3, 1)",
+        "purpose": "The single easing for all state transitions and reveals."
+      },
+      {
+        "name": "color-shift",
+        "value": "0.3s to 0.5s",
+        "purpose": "Text, border and mark colour changes; unit lighting at 0.5s."
+      },
+      {
+        "name": "underline-scale",
+        "value": "0.35s",
+        "purpose": "Nav underline and masthead background."
+      },
+      {
+        "name": "rising-fill",
+        "value": "0.45s scaleY from bottom",
+        "purpose": "Button hover and focus fill."
+      },
+      {
+        "name": "surface-reveal",
+        "value": "1.1s translateY(14%) to 0, stagger 0.08/0.16/0.26s",
+        "purpose": "Lineup bottles surface once on intersection."
+      },
+      {
+        "name": "rule-fill",
+        "value": "1.8s scaleX, 0.2s delay",
+        "purpose": "Volume rule fills once on intersection."
+      },
+      {
+        "name": "wave-drift",
+        "value": "9s and 13s linear infinite, opposite directions",
+        "purpose": "The two waterline waves."
+      },
+      {
+        "name": "sea-rise",
+        "value": "translateY(var(--rise) * -58svh); -22svh at 760px",
+        "purpose": "Scroll-linked rise of the sea."
+      },
+      {
+        "name": "reduced-motion",
+        "value": "prefers-reduced-motion: reduce",
+        "purpose": "No smooth scroll, still waves, no sea rise, no reveals, no bottle spin or bob; pointer and drag still answer; gauge still reads."
+      }
+    ],
+    "breakpoints": [
+      {
+        "name": "xs",
+        "value": "380px"
+      },
+      {
+        "name": "mobile",
+        "value": "760px"
+      },
+      {
+        "name": "tablet",
+        "value": "900px"
+      },
+      {
+        "name": "narrow-desktop",
+        "value": "1100px"
+      }
+    ]
+  },
+  "components": [
+    {
+      "name": "Primary Button",
+      "kind": "button",
+      "refersTo": "button-primary",
+      "description": "Magenta action; a darker fill rises from the bottom on hover and focus.",
+      "html": "<a class=\"ds-btn ds-btn-primary\" href=\"#\">اطلب لمحلك</a>",
+      "css": ".ds-btn { position: relative; isolation: isolate; overflow: hidden; display: inline-flex; align-items: center; justify-content: center; gap: 0.6em; min-height: 52px; padding: 0.7rem 1.6rem; border-radius: var(--radius, 6px); font: 600 1.0625rem/1.2 var(--f-text, \"Alexandria Variable\", system-ui, sans-serif); text-decoration: none; cursor: pointer; transition: color 0.3s cubic-bezier(0.16,1,0.3,1), border-color 0.3s cubic-bezier(0.16,1,0.3,1); } .ds-btn-primary { --rise: var(--magenta-ink, #7c1f6e); background: var(--magenta, #a0308f); color: #fff; border: 2px solid var(--magenta, #a0308f); } .ds-btn-primary::before { content: \"\"; position: absolute; inset: 0; z-index: -1; background: var(--rise); transform: scaleY(0); transform-origin: 50% 100%; transition: transform 0.45s cubic-bezier(0.16,1,0.3,1); } .ds-btn-primary:hover::before, .ds-btn-primary:focus-visible::before { transform: scaleY(1); } .ds-btn-primary:active { transform: translateY(1px); } .ds-btn-primary:focus-visible { outline: 3px solid var(--blue, #3fb4de); outline-offset: 3px; }"
+    },
+    {
+      "name": "Ghost Button",
+      "kind": "button",
+      "refersTo": "button-ghost",
+      "description": "Secondary action on air; ink outline, foam rises.",
+      "html": "<a class=\"ds-btn ds-btn-ghost\" href=\"#\">جالون للبيت</a>",
+      "css": ".ds-btn { position: relative; isolation: isolate; overflow: hidden; display: inline-flex; align-items: center; justify-content: center; gap: 0.6em; min-height: 52px; padding: 0.7rem 1.6rem; border-radius: var(--radius, 6px); font: 600 1.0625rem/1.2 var(--f-text, \"Alexandria Variable\", system-ui, sans-serif); text-decoration: none; cursor: pointer; transition: color 0.3s cubic-bezier(0.16,1,0.3,1), border-color 0.3s cubic-bezier(0.16,1,0.3,1); } .ds-btn-ghost { --rise: var(--foam, #d6f0ee); background: transparent; color: var(--ink, #0a2428); border: 2px solid var(--ink, #0a2428); } .ds-btn-ghost::before { content: \"\"; position: absolute; inset: 0; z-index: -1; background: var(--rise); transform: scaleY(0); transform-origin: 50% 100%; transition: transform 0.45s cubic-bezier(0.16,1,0.3,1); } .ds-btn-ghost:hover::before, .ds-btn-ghost:focus-visible::before { transform: scaleY(1); } .ds-btn-ghost:active { transform: translateY(1px); } .ds-btn-ghost:focus-visible { outline: 3px solid var(--blue, #3fb4de); outline-offset: 3px; }"
+    },
+    {
+      "name": "Light Button (order band)",
+      "kind": "button",
+      "refersTo": "button-light",
+      "description": "Large white button used only inside the magenta order band.",
+      "html": "<div style=\"background:#a0308f;padding:24px;display:flex;gap:12px\"><a class=\"ds-btn ds-btn-light\" href=\"#\">واتساب</a><a class=\"ds-btn ds-btn-outline-light\" href=\"#\"><span dir=\"ltr\">+20 1XX XXX XXXX</span></a></div>",
+      "css": ".ds-btn { position: relative; isolation: isolate; overflow: hidden; display: inline-flex; align-items: center; justify-content: center; gap: 0.6em; min-height: 52px; padding: 0.7rem 1.6rem; border-radius: var(--radius, 6px); font: 600 1.0625rem/1.2 var(--f-text, \"Alexandria Variable\", system-ui, sans-serif); text-decoration: none; cursor: pointer; transition: color 0.3s cubic-bezier(0.16,1,0.3,1), border-color 0.3s cubic-bezier(0.16,1,0.3,1); min-height: 60px; padding: 0.8rem 2rem; font-size: 1.15rem; } .ds-btn-light { --rise: var(--foam, #d6f0ee); background: #fff; color: var(--magenta-ink, #7c1f6e); border: 2px solid #fff; } .ds-btn-outline-light { --rise: rgb(255 255 255 / 0.16); background: transparent; color: #fff; border: 2px solid rgb(255 255 255 / 0.75); } .ds-btn-light::before { content: \"\"; position: absolute; inset: 0; z-index: -1; background: var(--rise); transform: scaleY(0); transform-origin: 50% 100%; transition: transform 0.45s cubic-bezier(0.16,1,0.3,1); } .ds-btn-light:hover::before, .ds-btn-light:focus-visible::before { transform: scaleY(1); } .ds-btn-light:active { transform: translateY(1px); } .ds-btn-light:focus-visible { outline: 3px solid var(--blue, #3fb4de); outline-offset: 3px; } .ds-btn-outline-light::before { content: \"\"; position: absolute; inset: 0; z-index: -1; background: var(--rise); transform: scaleY(0); transform-origin: 50% 100%; transition: transform 0.45s cubic-bezier(0.16,1,0.3,1); } .ds-btn-outline-light:hover::before, .ds-btn-outline-light:focus-visible::before { transform: scaleY(1); } .ds-btn-outline-light:active { transform: translateY(1px); } .ds-btn-outline-light:focus-visible { outline: 3px solid var(--blue, #3fb4de); outline-offset: 3px; }"
+    },
+    {
+      "name": "Masthead Navigation",
+      "kind": "nav",
+      "refersTo": "lang-toggle",
+      "description": "Scrolled masthead: anchors with a magenta underline that scales in, EN toggle, small order button.",
+      "html": "<header class=\"ds-mast\" dir=\"rtl\"><nav class=\"ds-nav\"><a href=\"#\">الأحجام</a><a href=\"#\">للمحلات</a><a href=\"#\">الجالون</a><a href=\"#\">تواصل</a></nav><button class=\"ds-lang\" type=\"button\">EN</button></header>",
+      "css": ".ds-mast { display: flex; align-items: center; gap: 2rem; padding: 14px 24px; background: rgb(238 244 243 / 0.82); backdrop-filter: blur(10px) saturate(1.3); box-shadow: 0 1px 0 rgb(10 36 40 / 0.08), 0 8px 24px -12px rgb(10 36 40 / 0.25); font-family: var(--f-text, \"Alexandria Variable\", system-ui, sans-serif); } .ds-nav { display: flex; gap: 2rem; margin-inline-end: auto; } .ds-nav a { position: relative; font-weight: 500; font-size: 0.98rem; text-decoration: none; padding-block: 0.4rem; color: var(--ink, #0a2428); } .ds-nav a::after { content: \"\"; position: absolute; inset-inline: 0; bottom: 0; height: 2px; background: var(--magenta, #a0308f); transform: scaleX(0); transition: transform 0.35s cubic-bezier(0.16,1,0.3,1); } .ds-nav a:hover::after, .ds-nav a:focus-visible::after { transform: scaleX(1); } .ds-lang { min-width: 44px; min-height: 42px; padding: 0 0.75rem; border: 1.5px solid rgb(10 36 40 / 0.3); border-radius: 6px; background: transparent; color: var(--ink, #0a2428); font: 600 0.92rem/1 inherit; cursor: pointer; transition: border-color 0.25s, background-color 0.25s; } .ds-lang:hover { border-color: var(--ink, #0a2428); background: rgb(255 255 255 / 0.6); } .ds-nav a:focus-visible, .ds-lang:focus-visible { outline: 3px solid var(--blue, #3fb4de); outline-offset: 3px; border-radius: 4px; }"
+    },
+    {
+      "name": "Edge Litre Gauge",
+      "kind": "custom",
+      "refersTo": "gauge-tube",
+      "description": "Fixed tube on the inline-end edge, filled by scroll; reached ticks turn magenta, the current chip turns magenta.",
+      "html": "<div class=\"ds-gauge\" dir=\"rtl\"><div class=\"ds-tube\"><span class=\"ds-fill\"></span><span class=\"ds-mark is-lit\" style=\"--pos:.22\"><i></i><b>٣٣٠</b></span><span class=\"ds-mark is-lit is-current\" style=\"--pos:.44\"><i></i><b>٦٠٠</b></span><span class=\"ds-mark\" style=\"--pos:.66\"><i></i><b>١٫٥</b></span><span class=\"ds-mark\" style=\"--pos:1\"><i></i><b>١٨٫٩</b></span></div><span class=\"ds-read\">٦٠٠ مل</span></div>",
+      "css": ".ds-gauge { display: grid; justify-items: end; gap: 0.6rem; padding: 16px 16px 16px 80px; background: #0b5f66; font-family: var(--f-text, \"Alexandria Variable\", system-ui, sans-serif); font-variant-numeric: tabular-nums; } .ds-tube { position: relative; width: 12px; height: 240px; border: 1.5px solid rgb(10 36 40 / 0.4); border-radius: 6px; background: rgb(238 244 243 / 0.75); box-shadow: 0 0 0 3px rgb(238 244 243 / 0.3); } .ds-fill { position: absolute; inset: 2px; border-radius: 4px; background: linear-gradient(to top, #0b5f66, #1ba39c 70%, #3fb4de); transform: scaleY(0.44); transform-origin: 50% 100%; } .ds-mark { position: absolute; inset-inline-end: -1.5px; bottom: calc(var(--pos) * 100% - 1px); display: flex; align-items: center; gap: 6px; flex-direction: row-reverse; translate: 0 50%; } .ds-mark i { display: block; width: 20px; height: 2px; background: #0a2428; } .ds-mark b { font: 600 0.72rem/1 inherit; color: #0a2428; background: rgb(238 244 243 / 0.9); padding: 0.2rem 0.35rem; border-radius: 3px; transition: background-color 0.35s cubic-bezier(0.16,1,0.3,1), color 0.35s cubic-bezier(0.16,1,0.3,1); } .ds-mark.is-lit i { background: #a0308f; } .ds-mark.is-current b { background: #a0308f; color: #fff; } .ds-read { font-size: 0.74rem; font-weight: 600; color: #0a2428; background: rgb(238 244 243 / 0.92); padding: 0.15rem 0.45rem; border-radius: 4px; }"
+    },
+    {
+      "name": "Waterline",
+      "kind": "custom",
+      "description": "Air above a translucent sea with two drifting SVG waves; the sea rises with scroll.",
+      "html": "<div class=\"ds-water\"><div class=\"ds-sea\"><svg class=\"ds-wave\" viewBox=\"0 0 1200 40\" preserveAspectRatio=\"none\"><path d=\"M0 20 Q 75 6 150 20 T 300 20 T 450 20 T 600 20 T 750 20 T 900 20 T 1050 20 T 1200 20 V 40 H 0 Z\"/></svg><svg class=\"ds-wave ds-wave-b\" viewBox=\"0 0 1200 40\" preserveAspectRatio=\"none\"><path d=\"M0 20 Q 75 6 150 20 T 300 20 T 450 20 T 600 20 T 750 20 T 900 20 T 1050 20 T 1200 20 V 40 H 0 Z\"/></svg></div></div>",
+      "css": ".ds-water { position: relative; height: 220px; overflow: hidden; background: #eef4f3; } .ds-sea { position: absolute; inset-inline: 0; top: 62%; height: 100%; background: linear-gradient(to bottom, rgb(27 163 156 / 0.72) 0, rgb(19 133 138 / 0.9) 22%, #0b5f66 46%); } .ds-wave { position: absolute; inset-inline: 0; top: -19px; width: 200%; height: 20px; fill: rgb(27 163 156 / 0.72); animation: ds-drift 9s linear infinite; } .ds-wave-b { top: -13px; height: 14px; opacity: 0.55; fill: rgb(214 240 238 / 0.9); animation-duration: 13s; animation-direction: reverse; } @keyframes ds-drift { to { transform: translateX(-50%); } } @media (prefers-reduced-motion: reduce) { .ds-wave { animation: none; } }"
+    },
+    {
+      "name": "Route Rail",
+      "kind": "custom",
+      "refersTo": "route-stop",
+      "description": "Three stops on a ruled road; the last stop, the visitor, is magenta.",
+      "html": "<ol class=\"ds-route\" dir=\"rtl\"><li><span class=\"ds-stop\"></span><h3>الصبح في شبرامنت</h3></li><li><span class=\"ds-stop\"></span><h3>على الخط</h3></li><li class=\"ds-you\"><span class=\"ds-stop\"></span><h3>قدّام محلك</h3></li></ol>",
+      "css": ".ds-route { list-style: none; margin: 0; padding: 3.25rem 24px 24px; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 0 2rem; position: relative; background: #08484e; } .ds-route::before { content: \"\"; position: absolute; top: 0.95rem; inset-inline: 24px; height: 14px; border-top: 2px solid #b7dedb; background: repeating-linear-gradient(to left, rgb(183 222 219 / 0.55) 0 1px, transparent 1px 18px); mask: linear-gradient(to bottom, #000 45%, transparent); } .ds-route li { position: relative; } .ds-stop { position: absolute; top: -2.95rem; inset-inline-start: 0; width: 22px; height: 22px; border-radius: 50%; background: #08484e; border: 3px solid #eaf7f6; } .ds-you .ds-stop { background: #a0308f; border-color: #fff; outline: 2px solid #b9449f; outline-offset: 4px; } .ds-route h3 { margin: 0; font: 700 1.4rem/1.35 var(--f-display, \"Reem Kufi\", sans-serif); color: #fff; }"
+    },
+    {
+      "name": "Volume Rule",
+      "kind": "custom",
+      "refersTo": "volume-rule-track",
+      "description": "0 to 19 L track at true proportion with a water fill and a mark per size.",
+      "html": "<div class=\"ds-vrule\" dir=\"rtl\"><div class=\"ds-track\"><span class=\"ds-vfill\"></span><span class=\"ds-vmark\" style=\"--at:.33;height:1.25rem\"></span><span class=\"ds-vmark\" style=\"--at:.6;height:5.5rem\"></span><span class=\"ds-vmark\" style=\"--at:1.5;height:3.4rem\"></span><span class=\"ds-vmark ds-end\" style=\"--at:18.9;height:1.25rem\"></span></div></div>",
+      "css": ".ds-vrule { background: #0b5f66; padding: 6.5rem 24px 24px; } .ds-track { position: relative; height: 26px; background: rgb(234 247 246 / 0.1); border: 1.5px solid rgb(234 247 246 / 0.55); border-radius: 3px; } .ds-vfill { position: absolute; inset-block: 0; inset-inline-start: 0; width: calc(18.9 / 19 * 100%); background: linear-gradient(to bottom, #3fb4de, #1ba39c); } .ds-vmark { position: absolute; bottom: 100%; inset-inline-start: calc(var(--at) / 19 * 100%); width: 3px; background: #b9449f; } .ds-end { background: #3fb4de; }"
+    }
+  ],
+  "narrative": {
+    "northStar": "The Level Gauge",
+    "overview": "Erwina is measured, not splashed. The whole page is one instrument: a pale band of air at the top, a body of water below it that rises as you scroll, and an engraved litre scale running the page edge. Every product size is a mark on that scale, drawn at true proportion, and the visitor's scroll position is a reading on it. The Nilometer is the reference: Kufic lettering cut beside ruled tick lines, numerals that are read, not decorated.\n\nThe system is Arabic-first and right-to-left, with English as a toggle that swaps metrics (line-height, display size, word spacing) rather than layout. Density is low and civic: each section is one whole field of colour, one heading pair, one gauge part. Depth is told by colour descending a fixed ladder, never by stacked cards or shadows. The confirmed rejection is the category default: blue gradient wash, splash photography, a centred hero bottle and \"pure natural spring\" language.",
+    "keyCharacteristics": [
+      "Whole-field colour sections descending a fixed depth ladder: air, deep, deeper, abyss, the magenta order band, night.",
+      "Gauge parts instead of containers: tick rules, level marks, a waterline with a slow wave, a route rail, a volume rule.",
+      "Reem Kufi for display and quantities, Alexandria for all running text, tabular Arabic-Indic numerals everywhere.",
+      "Magenta is the only action colour.",
+      "Logical properties throughout; direction-dependent fills and arrows flip explicitly under `dir=\"ltr\"`.",
+      "A live three.js bottle carrying the real logo on a gauge-ruled label, with a static poster as the designed fallback."
+    ],
+    "rules": [
+      {
+        "name": "The Depth Ladder Rule",
+        "body": "Sections descend and never climb back: air, deep, deeper, abyss, the magenta band, night. Each section is one flat field of its step. A new section takes the next rung, not a new colour.",
+        "section": "colors"
+      },
+      {
+        "name": "The One Action Colour Rule",
+        "body": "Magenta means \"act\" or \"you are here\". It never fills a decorative shape, a heading, or a section other than the order band.",
+        "section": "colors"
+      },
+      {
+        "name": "The Water-Only Gradient Rule",
+        "body": "Gradients exist only where they depict water: the sea body (teal to deep), gauge fills and the volume-rule fill (deep to teal to blue). Tick rules are drawn with repeating hard-stop gradients as an engraving technique. No gradient as ornament, no gradient text, no gradient backgrounds on sections.",
+        "section": "colors"
+      },
+      {
+        "name": "The Engraved Numeral Rule",
+        "body": "Every quantity is tabular and localised: Arabic-Indic digits via `Intl.NumberFormat(\"ar-EG\")` in Arabic, Latin in English, never hard-coded. Volumes on the page are set in Reem Kufi.",
+        "section": "typography"
+      },
+      {
+        "name": "The Two Scripts Rule",
+        "body": "Arabic display runs at 1.3 line-height; English display drops to 1.06, shrinks one step (`display-en`) and adds 0.15em word spacing. Letter-spacing stays 0 in both. Never track Arabic.",
+        "section": "typography"
+      },
+      {
+        "name": "The Kufic Stays Short Rule",
+        "body": "Reem Kufi sets headlines, titles and numerals only. Paragraphs, buttons, labels and navigation are Alexandria.",
+        "section": "typography"
+      },
+      {
+        "name": "The True Proportion Rule",
+        "body": "All product images share one pixels-per-centimetre factor (`--k`: 0.36 desktop, 0.3 at 1100px, 0.15 at 760px) applied to their rendered pixel heights. Never size a product image on its own; change `--k`.",
+        "section": "layout"
+      },
+      {
+        "name": "The Clear Edge Rule",
+        "body": "Above 900px, water sections reserve `gauge-clearance` (136px) on the inline-end side so content never runs under the fixed edge gauge.",
+        "section": "layout"
+      },
+      {
+        "name": "The Flat Water Rule",
+        "body": "Nothing inside a section casts a shadow. No cards, no raised panels; separation is a 1px `on-deep` rule at 18 to 20% alpha or a change of rung.",
+        "section": "elevation"
+      },
+      {
+        "name": "The Still Water Rule",
+        "body": "Under `prefers-reduced-motion: reduce`: smooth scroll is off, the waves stop, the sea does not rise, the reveals are skipped (content is shown in place), and the bottle neither spins nor bobs but still answers the pointer and drag. Scroll still advances the gauge reading, because that is state, not animation.",
+        "section": "components"
+      }
+    ],
+    "dos": [
+      "**Do** give each new section the next rung of the depth ladder as one flat field.",
+      "**Do** build new components from gauge parts: ruled ticks, level marks, fills that rise, a baseline.",
+      "**Do** keep magenta for actions and the current mark; use `magenta-lift` for magenta on dark water.",
+      "**Do** format every number with `Intl.NumberFormat` for the active language and keep it tabular.",
+      "**Do** use logical properties and add an explicit `dir=\"ltr\"` counterpart for any physical direction.",
+      "**Do** size product images through the shared `--k` scale only.",
+      "**Do** keep a static image fallback for any WebGL element and pause its loop when off-screen."
+    ],
+    "donts": [
+      "**Don't** use the category arrangement: blue gradient wash, splash photography, centred hero bottle, \"pure natural spring\" copy.",
+      "**Don't** use cards, raised panels, or shadows inside sections.",
+      "**Don't** use gradients as decoration; gradients depict water or fill a gauge.",
+      "**Don't** track Arabic or set paragraphs in Reem Kufi.",
+      "**Don't** add icon fonts or emoji; icons are inline stroked SVG in `currentColor`.",
+      "**Don't** let content run under the edge gauge above 900px."
+    ]
+  }
+}

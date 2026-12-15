@@ -547,14 +547,9 @@ html[lang="en"] .order .display {
   font-size: 0.5em;
   color: inherit;
 }
-.unit .vol,
-.unit .use {
-  opacity: 0.55;
-  transition: opacity 0.5s var(--ease-out), color 0.5s var(--ease-out);
-}
-.unit.is-lit .vol,
-.unit.is-lit .use {
-  opacity: 1;
+/* Unlit sizes recede by colour, not opacity, so captions keep AA contrast on the deep ground. */
+.unit .vol {
+  color: var(--on-deep-2);
 }
 .unit.is-lit .vol {
   color: #fff;
@@ -596,7 +591,6 @@ html[lang="en"] .order .display {
   margin-top: 4.5rem;
   font-size: 0.85rem;
   color: var(--on-deep-2);
-  opacity: 0.85;
 }
 
 /* Surfacing reveal */
