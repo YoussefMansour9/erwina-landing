@@ -177,7 +177,7 @@ function addLabelAndCap(g, s, { labelCanvas, capColor, seg, lowPower = false }) 
 export function buildBottle(kind, { labelCanvas, capColor = "#1ba39c", lowPower = false, seg = 112, glass = false, empty = false } = {}) {
   const s = SHAPES[kind];
   const g = new Group();
-  if (glass) return buildGlass(g, s, { labelCanvas, capColor, seg, empty });
+  if (glass && !empty) return buildGlass(g, s, { labelCanvas, capColor, seg, empty });
   // Alpha-blended PET rather than transmission: the canvas is transparent, so the page itself
   // (air above, sea below) must show through the bottle.
   const shellGeo = new LatheGeometry(profile(s), seg);
@@ -197,6 +197,10 @@ export function buildBottle(kind, { labelCanvas, capColor = "#1ba39c", lowPower 
   petFront.renderOrder = 3;
   g.add(petBack, petFront);
 
+  if (empty) {
+    addLabelAndCap(g, s, { labelCanvas, capColor, seg, lowPower });
+    return g;
+  }
   const water = new MeshPhysicalMaterial({
     color: new Color(s.gallon ? "#4fb6e3" : "#7fd2f0"),
     roughness: 0.03,

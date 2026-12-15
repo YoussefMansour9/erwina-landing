@@ -5,7 +5,8 @@ import { Color, DirectionalLight, Group, OrthographicCamera } from "three";
 import { buildBottle, createRenderer, createStage, SHAPES } from "../src/bottle.js";
 import { drawLabel, loadImage } from "../src/label.js";
 
-const PX_PER_UNIT = 300; // shared scale, so renders keep true relative size
+const PX_PER_UNIT = 300;
+const only = new URLSearchParams(location.search).get("only")?.split(","); // shared scale, so renders keep true relative size
 const status = document.getElementById("status");
 
 async function render(kind, file, { volume, yaw = -0.35, level, labelAspect, ppu = PX_PER_UNIT, ground = null, empty = false }) {
@@ -18,6 +19,7 @@ async function render(kind, file, { volume, yaw = -0.35, level, labelAspect, ppu
   const labelH = s.label[1] - s.label[0];
   const label = drawLabel(logo, { volume, aspect: labelAspect ?? circumference / labelH });
   const bottle = buildBottle(kind, { labelCanvas: label, capColor: "#1ba39c", seg: 160, glass: !!ground, empty });
+  if (only && !only.includes(file)) return;
   SHAPES[kind] = restore;
   const h = bottle.userData.height;
   const w = s.R * 2;

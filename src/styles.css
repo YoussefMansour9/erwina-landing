@@ -547,8 +547,21 @@ html[lang="en"] .order .display {
   font-size: 0.5em;
   color: inherit;
 }
+.unit .vol,
+.unit .use {
+  opacity: 0.55;
+  transition: opacity 0.5s var(--ease-out), color 0.5s var(--ease-out);
+}
+.unit.is-lit .vol,
+.unit.is-lit .use {
+  opacity: 1;
+}
 .unit.is-lit .vol {
   color: #fff;
+}
+.unit.is-current .vol {
+  text-decoration: underline 3px var(--magenta-lift);
+  text-underline-offset: 0.25em;
 }
 .pack::before {
   transition: width 0.5s var(--ease-out);
@@ -671,8 +684,12 @@ html[dir="ltr"] .vrule-fill {
 .vmark {
   transition: background-color 0.4s var(--ease-out), width 0.4s var(--ease-out);
 }
+.vmark {
+  opacity: 0.45;
+}
 .vmark.is-lit {
   width: 3px;
+  opacity: 1;
 }
 .vmark.is-current {
   background: #fff;
@@ -1109,9 +1126,19 @@ html[dir="ltr"] .swap {
     width: 2px;
     height: 5px;
   }
-  .gauge-mark b,
-  .gauge-read {
+  .gauge-mark b {
     display: none;
+  }
+  .gauge-mark.is-current i {
+    height: 11px;
+    background: var(--magenta);
+  }
+  .gauge-read {
+    position: absolute;
+    top: 11px;
+    inset-inline-end: 12px;
+    font-size: 0.78rem;
+    box-shadow: 0 2px 8px -3px rgb(10 36 40 / 0.4);
   }
   .nav {
     display: none;
@@ -1272,9 +1299,9 @@ html[dir="ltr"] .swap {
 @media (min-width: 901px) {
   .sizes,
   .shops {
-    padding-inline-end: max(var(--gutter), 104px);
+    padding-inline-end: max(var(--gutter), 136px);
   }
   .gallon {
-    padding-inline-end: max(104px, calc((100vw - var(--max)) / 2));
+    padding-inline-end: max(136px, calc((100vw - var(--max)) / 2));
   }
 }
