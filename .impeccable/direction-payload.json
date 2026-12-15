@@ -1,0 +1,128 @@
+{
+  "title": "Choose the visual world for the Erwina landing page",
+  "question": "The roll assigned The Level Gauge. Keep it, take an alternate, or re-roll.",
+  "options": [
+    {
+      "id": "assigned",
+      "label": "The Level Gauge",
+      "kicker": "THE ROLL",
+      "lineage": "Cairo's Roda Nilometer and graduated measuring vessels",
+      "thesis": "Every Erwina size is an engraved mark on one gauge, and the water rises past them as you scroll.",
+      "palette": ["#0b5f66", "#3fb4de", "#eef4f3", "#a0308f", "#0a2428"],
+      "materials": ["engraved tick marks", "a live water column", "tabular Arabic-Indic numerals"],
+      "viewport": "A tall gauge runs down the page edge; the 3D bottle sits half-submerged at the waterline, the Arabic headline beside it, and the order button rides the water surface.",
+      "risk": "If the gauge turns decorative it reads as heritage tourism. It must never suggest the water comes from the Nile, because that is not a confirmed fact.",
+      "raised": [
+        { "from": "challenger-dumbar", "raise": "The logo's magenta and teal take over whole bands of the page instead of appearing as small accents." },
+        { "from": "challenger-laban", "raise": "Size marks are drawn to true proportion, so 18.9 L physically towers over 330 ml." },
+        { "from": "challenger-forge", "raise": "Every volume is set in tabular numerals on ruled measurement lines, measured like a craftsman's chalk marks." }
+      ]
+    },
+    {
+      "id": "model-pick",
+      "label": "Van Lettering",
+      "kicker": "IMPECCABLE’S PICK",
+      "lineage": "Egyptian hand-painted truck and shopfront sign lettering",
+      "thesis": "The Erwina van is the billboard: the page is painted like the delivery truck that pulls up at your shop.",
+      "palette": ["#ffffff", "#a0308f", "#1ba39c", "#f2c230", "#13171a"],
+      "materials": ["sign-painter Arabic display lettering", "enamel paint on steel panels", "route stop list"],
+      "viewport": "The side of a painted van fills the screen with huge Arabic lettering and the 3D bottle in the painted window. The stops along the route form the scroll.",
+      "risk": "It turns kitsch if the lettering is a stock font pretending to be hand-painted, and it is the most 'local' reading of the brief that other agencies would also reach for."
+    },
+    {
+      "id": "challenger-cases",
+      "label": "The Case Wall",
+      "verdict": "competitive",
+      "lineage": "sneaker archive box stacks, fused with a shop's stockroom of shrink-wrapped cases",
+      "thesis": "Products shown the way shops see them: a wall of stacked Erwina cases whose end labels you read and pull out.",
+      "palette": ["#c9cfce", "#ffffff", "#a0308f", "#1ba39c", "#111416"],
+      "materials": ["shrink film sheen", "printed end labels", "stacked case grid"],
+      "viewport": "A stockroom wall of cases with one case sliding out at the 3D bottle; each end label names its size.",
+      "case": "Shop owners recognise it instantly (it wins audience identification). It ties on product clarity, but its labels want pack counts that are not confirmed yet.",
+      "risk": "It gets busy on phones, and it is only as honest as the case facts we can publish.",
+      "hero": "https://impeccable.style/worlds/cards/textiles-weave-drape-fashion-sneaker-box-stacks-hero.webp"
+    },
+    {
+      "id": "challenger-dumbar",
+      "label": "Modular Identity Bars",
+      "verdict": "declined",
+      "lineage": "Studio Dumbar identity systems",
+      "thesis": "Loud colour bars snapped over photographs.",
+      "palette": ["#a0308f", "#1ba39c", "#3fb4de", "#f2c230"],
+      "materials": ["flat vector bars", "photography"],
+      "viewport": "Colour bars stacked over a product photo.",
+      "case": "It needs a photo library Erwina doesn't have, and a Dutch corporate grammar doesn't speak to a Giza shopkeeper.",
+      "risk": "It turns into generic agency branding.",
+      "kept": "Total commitment of the brand colours as whole-page fields.",
+      "hero": "https://impeccable.style/worlds/cards/studio-dumbar-identity-hero.webp"
+    },
+    {
+      "id": "challenger-laban",
+      "label": "Dance Score",
+      "verdict": "declined",
+      "lineage": "Labanotation",
+      "thesis": "A vertical staff where length is exact quantity.",
+      "palette": ["#ffffff", "#111111", "#bfbfbf"],
+      "materials": ["score paper", "hatched blocks"],
+      "viewport": "A centre staff read upward.",
+      "case": "It is opaque to the audience and slows product clarity.",
+      "risk": "It reads as abstract art.",
+      "kept": "Length encodes true quantity.",
+      "hero": "https://impeccable.style/worlds/cards/notation-diagram-systems-labanotation-hero.webp"
+    },
+    {
+      "id": "challenger-forge",
+      "label": "Forge Blow",
+      "verdict": "declined",
+      "lineage": "blacksmith power hammer",
+      "thesis": "Heat, strike, measure.",
+      "palette": ["#141414", "#e2572b", "#8a8f93"],
+      "materials": ["iron scale", "stencil caps"],
+      "viewport": "A glowing bar under a hammer.",
+      "case": "Heat and iron fight the product, which is cool water.",
+      "risk": "It sends the wrong sensory message.",
+      "kept": "Tabular, ruled measurement as a typographic discipline.",
+      "hero": "https://impeccable.style/worlds/cards/metal-forging-patina-blacksmith-scale-shower-hero.webp"
+    },
+    {
+      "id": "challenger-teletext",
+      "label": "Teletext Service",
+      "verdict": "declined",
+      "lineage": "broadcast teletext",
+      "thesis": "Pages keyed by three-digit numbers.",
+      "palette": ["#000000", "#ffff00", "#00ffff", "#ffffff"],
+      "materials": ["block mosaic", "bitmap type"],
+      "viewport": "A P100 index page.",
+      "case": "Its bitmap Latin grid cannot carry Arabic-first RTL with dignity.",
+      "risk": "Retro novelty.",
+      "kept": "A strict grid that never breaks.",
+      "hero": "https://impeccable.style/worlds/cards/broadcast-programming-teletext-service-hero.webp"
+    },
+    {
+      "id": "challenger-onebit",
+      "label": "One-bit Desktop",
+      "verdict": "declined",
+      "lineage": "early one-bit desktops",
+      "thesis": "Windows, dithers and marching ants.",
+      "palette": ["#000000", "#ffffff"],
+      "materials": ["dither", "pixel chrome"],
+      "viewport": "Overlapping windows on a desktop.",
+      "case": "Monochrome kills a brand defined by magenta, teal and water blue.",
+      "risk": "Pure pastiche.",
+      "kept": "Every state carries a visible mark.",
+      "hero": "https://impeccable.style/worlds/cards/medium-native-one-bit-desktop-hero.webp"
+    }
+  ],
+  "reroll": { "registers": ["safer", "bolder"] },
+  "buildPath": { "value": "code", "toggle": false },
+  "canon": true,
+  "canonCard": {
+    "label": "The category standard",
+    "thesis": "A blue gradient, a splash photo and a centred bottle: what every water brand ships, done at full craft.",
+    "palette": ["#ffffff", "#0b3a6e", "#3fb4de"],
+    "materials": ["water splash", "soft gradients", "product packshots"],
+    "viewport": "A big bottle on a blue gradient with bubbles and a 'pure and natural' headline.",
+    "risk": "Indistinguishable from Aquafina, Nestlé Pure Life and every other brand by design."
+  },
+  "steer": true
+}
