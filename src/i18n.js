@@ -64,7 +64,7 @@ const en = {
   orderTitle: "Put Erwina<br />on your shelf",
   orderLede: "Tell us your shop's name and area, or your home address if you want a gallon, and we'll arrange the nearest van with you.",
   ctaWhatsapp: "WhatsApp",
-  placeholderNote: "Placeholder number until the company number is added.",
+  placeholderNote: "Placeholder number until the company number is added. The buttons are not live yet.",
   footWhere: "Shabramant distribution centre, Giza, Egypt",
   footCopy: "© 2026 Erwina",
 };

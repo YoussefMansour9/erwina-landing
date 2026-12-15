@@ -1,6 +1,7 @@
 import {
   ACESFilmicToneMapping,
   BackSide,
+  DoubleSide,
   FrontSide,
   CanvasTexture,
   CircleGeometry,
@@ -85,10 +86,98 @@ function capGeometry(r, h, segments) {
   return geo;
 }
 
+/**
+ * Renders for an opaque, known ground (the product sections): real transmission so the bottle
+ * refracts the deep-teal ground and reads as clear PET and water, not frosted plastic.
+ */
+function buildGlass(g, s, { labelCanvas, capColor, seg, empty }) {
+  const pet = new MeshPhysicalMaterial({
+    color: new Color(s.gallon ? "#d9f2fc" : "#ffffff"),
+    roughness: 0.02,
+    metalness: 0,
+    transmission: 1,
+    thickness: s.gallon ? 0.08 : 0.04,
+    ior: 1.5,
+    clearcoat: 1,
+    clearcoatRoughness: 0.02,
+    specularIntensity: 1,
+    envMapIntensity: 2.4,
+    side: DoubleSide,
+    transparent: true,
+    depthWrite: false, // let the water layer inside draw through the PET
+  });
+  g.add(new Mesh(new LatheGeometry(profile(s), seg), pet));
+  if (!empty) {
+    // Transmissive objects cannot see each other, so the water is a tinted layer drawn after the PET.
+    const water = new MeshPhysicalMaterial({
+      color: new Color("#47bfee"),
+      roughness: 0.04,
+      metalness: 0,
+      envMapIntensity: 1.1,
+      transparent: true,
+      opacity: s.gallon ? 0.4 : 0.36,
+      depthWrite: false,
+    });
+    const wp = profile(s, s.gallon ? 0.03 : 0.012).filter((v) => v.x > 0 && v.y > 0.04 && v.y <= s.level);
+    const topR = wp[wp.length - 1].x;
+    wp.unshift(new Vector2(0, 0.06));
+    wp.push(new Vector2(0, s.level));
+    g.add(new Mesh(new LatheGeometry(wp, seg), water));
+    const top = new Mesh(new CircleGeometry(topR, seg), water);
+    top.rotation.x = -Math.PI / 2;
+    top.position.y = s.level;
+    g.add(top);
+  }
+  addLabelAndCap(g, s, { labelCanvas, capColor, seg });
+  return g;
+}
+
+function addLabelAndCap(g, s, { labelCanvas, capColor, seg, lowPower = false }) {
+  if (labelCanvas) {
+    const tex = new CanvasTexture(labelCanvas);
+    tex.colorSpace = SRGBColorSpace;
+    tex.anisotropy = 8;
+    const [y0, y1] = s.label;
+    const label = new Mesh(
+      new CylinderGeometry(s.R + 0.004, s.R + 0.004, y1 - y0, seg, 1, true),
+      new MeshStandardMaterial({
+        map: tex,
+        emissiveMap: tex,
+        emissive: new Color("#ffffff"),
+        emissiveIntensity: 0.42,
+        roughness: 0.45,
+        metalness: 0,
+        envMapIntensity: 0.5,
+        toneMapped: false,
+      }),
+    );
+    label.position.y = (y0 + y1) / 2;
+    // Canvas centre (the logo panel) faces +z.
+    label.rotation.y = Math.PI;
+    g.add(label);
+    g.userData.labelTexture = tex;
+  }
+  const capMat = new MeshPhysicalMaterial({ color: new Color(capColor), roughness: 0.32, clearcoat: 0.6, clearcoatRoughness: 0.25 });
+  const capR = s.neckR + 0.045;
+  const cap = new Mesh(capGeometry(capR, s.capH, lowPower ? 96 : 192), capMat);
+  cap.position.y = s.neckTop - 0.06 + s.capH / 2;
+  g.add(cap);
+  const capTop = new Mesh(new CircleGeometry(capR, 48), capMat);
+  capTop.rotation.x = -Math.PI / 2;
+  capTop.position.y = s.neckTop - 0.06 + s.capH + 0.0005;
+  g.add(capTop);
+  const tamper = new Mesh(new TorusGeometry(capR - 0.005, 0.011, 8, 64), capMat);
+  tamper.rotation.x = Math.PI / 2;
+  tamper.position.y = s.neckTop - 0.07;
+  g.add(tamper);
+  g.userData.height = s.neckTop - 0.06 + s.capH;
+}
+
 /** Build one bottle as a Group with its base at y = 0. */
-export function buildBottle(kind, { labelCanvas, capColor = "#1ba39c", lowPower = false, seg = 112 } = {}) {
+export function buildBottle(kind, { labelCanvas, capColor = "#1ba39c", lowPower = false, seg = 112, glass = false, empty = false } = {}) {
   const s = SHAPES[kind];
   const g = new Group();
+  if (glass) return buildGlass(g, s, { labelCanvas, capColor, seg, empty });
   // Alpha-blended PET rather than transmission: the canvas is transparent, so the page itself
   // (air above, sea below) must show through the bottle.
   const shellGeo = new LatheGeometry(profile(s), seg);
@@ -130,46 +219,7 @@ export function buildBottle(kind, { labelCanvas, capColor = "#1ba39c", lowPower 
   top.renderOrder = 2;
   g.add(top);
 
-  if (labelCanvas) {
-    const tex = new CanvasTexture(labelCanvas);
-    tex.colorSpace = SRGBColorSpace;
-    tex.anisotropy = 8;
-    const [y0, y1] = s.label;
-    const label = new Mesh(
-      new CylinderGeometry(s.R + 0.004, s.R + 0.004, y1 - y0, seg, 1, true),
-      new MeshStandardMaterial({
-        map: tex,
-        emissiveMap: tex,
-        emissive: new Color("#ffffff"),
-        emissiveIntensity: 0.42,
-        roughness: 0.45,
-        metalness: 0,
-        envMapIntensity: 0.5,
-        toneMapped: false,
-      }),
-    );
-    label.position.y = (y0 + y1) / 2;
-    // Canvas centre (the logo panel) faces +z.
-    label.rotation.y = Math.PI;
-    g.add(label);
-    g.userData.labelTexture = tex;
-  }
-
-  const capMat = new MeshPhysicalMaterial({ color: new Color(capColor), roughness: 0.32, clearcoat: 0.6, clearcoatRoughness: 0.25 });
-  const capR = s.neckR + 0.045;
-  const cap = new Mesh(capGeometry(capR, s.capH, lowPower ? 96 : 192), capMat);
-  cap.position.y = s.neckTop - 0.06 + s.capH / 2;
-  g.add(cap);
-  const capTop = new Mesh(new CircleGeometry(capR, 48), capMat);
-  capTop.rotation.x = -Math.PI / 2;
-  capTop.position.y = s.neckTop - 0.06 + s.capH + 0.0005;
-  g.add(capTop);
-  const tamper = new Mesh(new TorusGeometry(capR - 0.005, 0.011, 8, 64), capMat);
-  tamper.rotation.x = Math.PI / 2;
-  tamper.position.y = s.neckTop - 0.07;
-  g.add(tamper);
-
-  g.userData.height = s.neckTop - 0.06 + s.capH;
+  addLabelAndCap(g, s, { labelCanvas, capColor, seg, lowPower });
   return g;
 }
 

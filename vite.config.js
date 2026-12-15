@@ -31,5 +31,6 @@ function renderSink() {
 
 export default defineConfig({
   plugins: [renderSink()],
+  base: "./",
   build: { target: "es2022", assetsInlineLimit: 0 },
 });

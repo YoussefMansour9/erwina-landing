@@ -116,16 +116,17 @@ p {
 }
 .display {
   font-size: clamp(2.7rem, 6.4vw, 6rem);
-  line-height: 1.12;
+  line-height: 1.3;
 }
 .display-2 {
   font-size: clamp(2.1rem, 4.4vw, 4rem);
-  line-height: 1.15;
+  line-height: 1.3;
 }
 html[lang="en"] .display,
 html[lang="en"] .display-2 {
-  letter-spacing: -0.02em;
-  line-height: 1.02;
+  letter-spacing: 0;
+  word-spacing: 0.15em;
+  line-height: 1.06;
 }
 html[lang="en"] .display {
   font-size: clamp(2.5rem, 4.9vw, 4.6rem);
@@ -296,9 +297,7 @@ html[lang="en"] .order .display {
   overflow: hidden;
   display: grid;
   grid-template-columns: minmax(0, 1.08fr) minmax(0, 0.92fr);
-  background:
-    linear-gradient(to bottom, rgb(255 255 255 / 0.65), transparent 40%),
-    var(--air);
+  background: var(--air);
   padding-inline: var(--gutter);
 }
 .hero::before {
@@ -365,13 +364,12 @@ html[lang="en"] .order .display {
   width: auto;
   object-fit: contain;
   transform: rotate(-4deg);
-  transition: opacity 0.35s var(--ease-out);
 }
 .hero-bottle.is-live .bottle-stage {
   opacity: 1;
 }
 .hero-bottle.is-live .bottle-poster {
-  opacity: 0;
+  visibility: hidden;
 }
 .drag-hint {
   position: absolute;
@@ -515,7 +513,6 @@ html[lang="en"] .order .display {
 .unit-art img {
   height: calc(var(--px) * var(--k) * 1px);
   width: auto;
-  filter: drop-shadow(0 18px 18px rgb(0 20 24 / 0.35));
 }
 .unit:nth-child(1) .unit-art img {
   --px: 534;
@@ -542,12 +539,22 @@ html[lang="en"] .order .display {
   font-weight: 700;
   font-size: clamp(2rem, 3.6vw, 3.4rem);
   line-height: 1;
-  color: #fff;
+  color: var(--on-deep-2);
+  transition: color 0.5s var(--ease-out);
   white-space: nowrap;
 }
 .unit-name {
   font-size: 0.5em;
-  color: var(--foam);
+  color: inherit;
+}
+.unit.is-lit .vol {
+  color: #fff;
+}
+.pack::before {
+  transition: width 0.5s var(--ease-out);
+}
+.unit.is-current .pack::before {
+  width: 32px;
 }
 .pack {
   font-weight: 600;
@@ -661,6 +668,15 @@ html[dir="ltr"] .vrule-fill {
   height: 1.25rem;
   background: var(--blue);
 }
+.vmark {
+  transition: background-color 0.4s var(--ease-out), width 0.4s var(--ease-out);
+}
+.vmark.is-lit {
+  width: 3px;
+}
+.vmark.is-current {
+  background: #fff;
+}
 .vmark::after {
   content: attr(data-label);
   position: absolute;
@@ -773,7 +789,8 @@ html[dir="ltr"] .route::before {
 .stop-you .stop-mark {
   background: var(--magenta);
   border-color: #fff;
-  box-shadow: 0 0 0 6px rgb(160 48 143 / 0.35);
+  outline: 2px solid var(--magenta-lift);
+  outline-offset: 4px;
 }
 .stop h3 {
   font-family: var(--f-display);
@@ -837,15 +854,11 @@ html[dir="ltr"] .route::before {
 .g img {
   height: clamp(240px, 34vw, 460px);
   width: auto;
-  filter: drop-shadow(0 24px 22px rgb(0 0 0 / 0.4));
 }
 .g figcaption {
   font-weight: 600;
   color: var(--on-deep-2);
   font-size: 0.95rem;
-}
-.g-empty img {
-  opacity: 0.88;
 }
 .swap {
   width: clamp(48px, 5vw, 72px);
@@ -961,47 +974,88 @@ html[dir="ltr"] .swap {
   border-color: var(--on-deep);
 }
 
-/* ---------- Page gauge ---------- */
+/* ---------- Page gauge: segmented litre scale, one engraved mark per size ---------- */
 .gauge {
+  --p: 0;
   position: fixed;
   z-index: 40;
-  inset-inline-end: 14px;
+  inset-inline-end: 18px;
   top: 50%;
   translate: 0 -50%;
   display: grid;
-  justify-items: center;
-  gap: 0.5rem;
+  justify-items: end;
+  gap: 0.6rem;
   pointer-events: none;
+  font-variant-numeric: tabular-nums;
 }
 .gauge-tube {
   position: relative;
-  width: 10px;
-  height: 38vh;
-  border: 1.5px solid rgb(10 36 40 / 0.35);
+  width: 12px;
+  height: 42vh;
+  border: 1.5px solid rgb(10 36 40 / 0.4);
   border-radius: 6px;
-  background: rgb(255 255 255 / 0.5);
-  overflow: hidden;
-  box-shadow: 0 0 0 3px rgb(255 255 255 / 0.25);
+  background: rgb(238 244 243 / 0.75);
+  box-shadow: 0 0 0 3px rgb(238 244 243 / 0.3);
 }
 .gauge-fill {
   position: absolute;
-  inset: 0;
+  inset: 2px;
+  border-radius: 4px;
   background: linear-gradient(to top, var(--deep), var(--teal) 70%, var(--blue));
-  transform: scaleY(0);
+  transform: scaleY(var(--p));
   transform-origin: 50% 100%;
 }
+.gauge-mark {
+  position: absolute;
+  inset-inline-end: -1.5px;
+  bottom: calc(var(--pos) * 100% - 1px);
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  flex-direction: row-reverse;
+  translate: 0 50%;
+}
+.gauge-mark i {
+  display: block;
+  width: 20px;
+  height: 2px;
+  background: var(--night);
+}
+.gauge-mark b {
+  font: 600 0.72rem/1 var(--f-text);
+  color: var(--night);
+  background: rgb(238 244 243 / 0.9);
+  padding: 0.2rem 0.35rem;
+  border-radius: 3px;
+  transition: background-color 0.35s var(--ease-out), color 0.35s var(--ease-out);
+}
+.gauge-mark.is-lit i {
+  background: var(--magenta);
+}
+.gauge-mark.is-current b {
+  background: var(--magenta);
+  color: #fff;
+}
 .gauge-read {
-  font-size: 0.72rem;
+  font-size: 0.74rem;
   font-weight: 600;
   color: var(--night);
-  background: rgb(255 255 255 / 0.85);
-  padding: 0.1rem 0.4rem;
+  background: rgb(238 244 243 / 0.92);
+  padding: 0.15rem 0.45rem;
   border-radius: 4px;
   white-space: nowrap;
 }
-.gauge-read i {
-  font-style: normal;
-  font-weight: 500;
+.placeholder-note.is-nudged {
+  animation: nudge 0.5s var(--ease-out);
+  background: rgb(255 255 255 / 0.16);
+}
+@keyframes nudge {
+  20% { transform: translateX(-6px); }
+  45% { transform: translateX(5px); }
+  70% { transform: translateX(-3px); }
+}
+.btn[aria-disabled="true"] {
+  cursor: default;
 }
 
 /* ---------- Responsive ---------- */
@@ -1016,6 +1070,47 @@ html[dir="ltr"] .swap {
 
 @media (max-width: 900px) {
   .gauge {
+    top: var(--header-h);
+    translate: none;
+    inset-inline: 0;
+    display: block;
+  }
+  .gauge-tube {
+    width: 100%;
+    height: 5px;
+    border: 0;
+    border-radius: 0;
+    background: rgb(10 36 40 / 0.12);
+    box-shadow: none;
+  }
+  .gauge-fill {
+    inset: 0;
+    border-radius: 0;
+    background: linear-gradient(to var(--fill-dir, left), var(--deep), var(--teal) 70%, var(--blue));
+    transform: scaleX(var(--p));
+    transform-origin: var(--fill-origin, right) 50%;
+  }
+  html[dir="ltr"] .gauge-fill {
+    --fill-dir: right;
+    --fill-origin: left;
+  }
+  .gauge-mark {
+    bottom: auto;
+    top: 0;
+    inset-inline-end: auto;
+    inset-inline-start: calc(var(--pos) * 100% - 2px);
+    translate: none;
+  }
+  .gauge-mark:last-child {
+    inset-inline-start: auto;
+    inset-inline-end: 0;
+  }
+  .gauge-mark i {
+    width: 2px;
+    height: 5px;
+  }
+  .gauge-mark b,
+  .gauge-read {
     display: none;
   }
   .nav {
@@ -1170,5 +1265,16 @@ html[dir="ltr"] .swap {
 @media (max-width: 380px) {
   .masthead .btn-sm {
     padding-inline: 0.8rem;
+  }
+}
+
+/* Keep content clear of the edge gauge on wide screens. */
+@media (min-width: 901px) {
+  .sizes,
+  .shops {
+    padding-inline-end: max(var(--gutter), 104px);
+  }
+  .gallon {
+    padding-inline-end: max(104px, calc((100vw - var(--max)) / 2));
   }
 }
